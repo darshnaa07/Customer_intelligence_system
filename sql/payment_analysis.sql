@@ -1,0 +1,22 @@
+
+USE novacart_analytics;
+
+-- Payment Method Analysis
+SELECT
+    payment_type,
+    COUNT(*) AS total_transactions,
+    ROUND(SUM(payment_value), 2) AS total_revenue,
+    ROUND(AVG(payment_value), 2) AS average_transaction_value
+FROM olist_order_payments_dataset
+GROUP BY payment_type
+ORDER BY total_revenue DESC;
+
+
+-- Payment Installment Analysis
+SELECT
+    payment_installments,
+    COUNT(*) AS total_transactions,
+    ROUND(SUM(payment_value), 2) AS total_revenue
+FROM olist_order_payments_dataset
+GROUP BY payment_installments
+ORDER BY total_revenue DESC;

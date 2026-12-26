@@ -1,0 +1,8 @@
+segments,Total_customers,Total_revenue,Average_spending,Average_recency,Average_frequency
+Inactive one time,36347,5881539.88,161.82,394.92,1.0
+Recent high value,14405,4353079.91,302.19,91.36,1.0
+Mid recency one time,18074,2738628.31,151.52,219.93,1.0
+Recent one time,21730,1584856.46,72.93,89.78,1.0
+Champions,989,367748.97,371.84,88.74,2.18
+At risk,996,292846.64,294.02,381.4,2.08
+Loyal Customer,816,203761.6,249.71,183.09,2.07
